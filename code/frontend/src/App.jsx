@@ -51,7 +51,7 @@ function App() {
         animate={{ opacity: 1, y: 0 }}
         className="max-w-7xl mx-auto"
       >
-        <header className="flex items-center justify-between mb-8">
+        <header className="flex flex-wrap gap-4 items-center justify-between mb-8">
           <div className="flex items-center gap-3">
             <div className="p-3 rounded-xl bg-gradient-to-br from-cyan-500 to-blue-600">
               <Dna className="w-8 h-8 text-white" />
@@ -63,8 +63,7 @@ function App() {
               <p className="text-gray-400 text-sm">Collaborative Protein Folding Simulation Dashboard</p>
             </div>
           </div>
-          <div className="flex gap-2">
-            {['dashboard', 'projects', 'collaboration'].map(tab => (
+          <div className="flex flex-wrap gap-2 min-w-0">{['dashboard', 'projects', 'collaboration'].map(tab => (
               <motion.button
                 key={tab}
                 whileHover={{ scale: 1.05 }}
@@ -112,7 +111,7 @@ function App() {
               </div>
 
               <div style={glassCard} className="p-6">
-                <div className="flex items-center justify-between mb-4">
+                <div className="flex flex-wrap gap-3 items-center justify-between mb-4">
                   <h2 className="text-xl font-semibold flex items-center gap-2">
                     <Activity className="w-5 h-5 text-cyan-400" />
                     Folding Simulation
@@ -191,7 +190,7 @@ function App() {
                       initial={{ opacity: 0, y: 10 }}
                       animate={{ opacity: 1, y: 0 }}
                       transition={{ delay: i * 0.1 }}
-                      className="p-4 rounded-xl bg-white/5 border border-white/10 flex items-center justify-between"
+                      className="p-4 rounded-xl bg-white/5 border border-white/10 flex flex-wrap gap-2 items-center justify-between"
                     >
                       <div className="flex items-center gap-4">
                         <div className="p-2 rounded-lg bg-cyan-500/20">
